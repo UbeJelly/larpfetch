@@ -21,6 +21,11 @@ Assuming you have already bash setup for Windows you can follow these steps to g
 6. $ exec bash, then see the changes with a quick fastfetch
 7. enjoy larping!
 
+> [!NOTE]  
+> If the image you set is too bright due to the retro effects but you wanna keep it, just edit the image from any editor.  
+> Reduce its value while adding a bit of saturation.  
+> Trial and error to get what you want it to look like, mostly.
+
 ## Theme
 ![sample.png](.github/sample.png)
 The default, glorious theme
