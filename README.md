@@ -19,12 +19,11 @@ Assuming you have already bash setup for Windows you can follow these steps to g
 4. Copy-paste this repo to your home, and edit the configs as mentioned
 5. Set the terminal font to FiraMono
 6. $ exec bash, then see the changes with a quick fastfetch
-7. enjoy larping!
+7. Enjoy larping!
 
 > [!NOTE]  
-> If the image you set is too bright due to the retro effects but you wanna keep it, just edit the image from any editor.  
-> Reduce its value while adding a bit of saturation.  
-> Trial and error to get what you want it to look like, mostly.
+> If the image you set is too bright due to the retro effects but you wanna keep it, just edit the image from any editor. Reduce its value while adding a bit of saturation. Basically a trial and error to get the look you wanted.
+
 
 ## Theme
 ![sample.png](.github/sample.png)
